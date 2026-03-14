@@ -49,4 +49,4 @@
 
 ---
 
-<sub>⚡ No degree. No certs. Just shipped code and a relentless work ethic.</sub>
+<sub>⚡ Always building. Always leveling up.</sub>
